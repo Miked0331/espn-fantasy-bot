@@ -4,11 +4,14 @@ from datetime import datetime
 from espn_api.football import League
 
 # ====== CONFIGURATION ======
-WEBHOOK_URL = "https://discord.com/api/webhooks/1405617529904431276/IelImRhaW67c1kHbEqkLqXiAHghuWC-BgpvlSKfid45kO2w1uUEk3hCvBAh2K88gIjGa"
-LEAGUE_ID = 904744294
-YEAR = 2025
-SWID = "{9F76E234-4FB7-4341-B3ED-80676A1FEC9B}"
-ESPN_S2 = "AEB79aFdCMIvtxQjambr5%2BJOQPQBQQeXWaacJKLJSbFXVLnGKeuY1uhshy5p7ycW77dfcLQcCK%2Bu2uBAgzN9IMNYjGgr3JnZDZL%2FLQZpicw5EpNUKhMrymyR2oG%2Fqt71g%2Bpc4ydTl0SVqY11jQHfalQ67ApQ7ieeD7UbZvy%2Bfes4Wo%2FsR%2BUkuQOtO0%2F6aiIOqdqeUGiSMnBctSeXGTCZHPRsIjG2D%2F%2Bb3w9natVo7Fq6qZg2H%2F3RUKBuErYjuZPzF2y8pz%2FKzP2092QM89ULo939WM43d%2BgSsuIIKyB3oVTe%2Bw%3D%3D"
+import os
+
+WEBHOOK_URL = os.getenv("WEBHOOK_URL")
+LEAGUE_ID = int(os.getenv("LEAGUE_ID"))
+SWID = os.getenv("SWID")
+ESPN_S2 = os.getenv("ESPN_S2")
+YEAR = int(os.getenv("YEAR"))
+
 UPDATE_INTERVAL = 600  # 10 minutes
 # ==========================
 
